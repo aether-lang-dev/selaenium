@@ -175,7 +175,7 @@ env(name: string) -> string {
     return v
 }
 
-aeb(cap) {
+aeb(cap, fs, os) {
     bldr.build() {
         root = "${bldr.source_dir(builder_context())}/.."
         set_tag = env("SEL_RELEASE_SET")

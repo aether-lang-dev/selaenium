@@ -7,7 +7,7 @@ import crystal
 import std.fs
 import std.string
 
-aeb(cap) {
+aeb(cap, fs) {
     bldr.build() {
         source_dir = bldr.source_dir(builder_context())
         tag_text, read_err = fs.read(string.concat(source_dir, "/../SELENIUM_CORE_VERSION"))

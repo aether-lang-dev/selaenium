@@ -50,7 +50,7 @@ _tag(srcdir: string) -> string {
 }
 _repo() -> string { return "aether-lang-dev/selaenium" }
 
-aeb(cap) {
+aeb(cap, os, fs, client) {
     bldr.build() {
         srcdir = bldr.source_dir(builder_context())
         tag = _tag(srcdir)

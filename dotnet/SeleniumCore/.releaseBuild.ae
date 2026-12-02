@@ -28,7 +28,7 @@ _stage_release_native(root: string, source_name: string, rid: string, native_nam
     return string.concat("native/", string.concat(rid, string.concat("/", native_name)))
 }
 
-aeb(cap) {
+aeb(cap, fs) {
     bldr.build() {
         prereq("dotnet:10")
         srcdir = bldr.source_dir(builder_context())

@@ -17,8 +17,8 @@ aeb(cap) {
         dep("java/.build.ae")
         dep("selenium_core/.build.ae")
         lib = dep_artifact("selenium_core/.build.ae", "shared_lib")
-        dep("org.junit.jupiter:junit-jupiter:6.1.1")
-        dep("org.junit.platform:junit-platform-console:6.1.1")
+        dep("maven:org.junit.jupiter:junit-jupiter:6.1.1")
+        dep("maven:org.junit.platform:junit-platform-console:6.1.1")
         java.javac_test() {
             release("22")
             source_layout("maven idiomatic")

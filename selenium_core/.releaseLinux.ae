@@ -7,7 +7,7 @@ import bldr
 import std.fs
 import std.string
 
-aeb(cap) {
+aeb(cap, fs) {
     bldr.build() {
         srcdir = bldr.source_dir(builder_context())
         root = string.concat(srcdir, "/..")

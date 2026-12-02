@@ -22,6 +22,7 @@
 // build errors. Bump ci/versions.env AEB_REF to v0.296 once released.
 import bldr
 import aether
+import std.string
 
 aeb(cap) {
     bldr.build() {

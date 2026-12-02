@@ -79,7 +79,7 @@ _prebuilt_engine_lib() -> string {
     return ""
 }
 
-aeb(cap) {
+aeb(cap, os, file) {
     bldr.build() {
         prereq("gcc")
         dep("selenium_core/.build.ae")

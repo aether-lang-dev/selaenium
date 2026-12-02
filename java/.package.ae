@@ -37,6 +37,7 @@
 // (FFM); skipped by preflight when absent (prereq jdk:22).
 import bldr
 import aether
+import std.string
 import java
 import java (jar_name, native_resource, release)
 
