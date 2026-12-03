@@ -37,16 +37,16 @@ One line installs a pinned `ae` (>= `AE_PIN`) THEN a pinned `aeb`, into
 bindings resolve their Maven deps on a fresh binary install:
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/aether-lang-dev/aeb/v0.348/get.sh \
-  | AE_PIN=0.958.0 AEB_REF=v0.348 sh
+curl -fsSL https://raw.githubusercontent.com/aether-lang-dev/aeb/v0.350/get.sh \
+  | AE_PIN=0.958.0 AEB_REF=v0.350 sh
 ```
 
 `get.sh` is also a sourceable library — a CI step can source it (set
 `AEBGET_SOURCE_ONLY=1` so sourcing only *defines* the functions) then drive it:
 
 ```bash
-AEBGET_SOURCE_ONLY=1 . <(curl -fsSL https://raw.githubusercontent.com/aether-lang-dev/aeb/v0.348/get.sh)
-AE_PIN=0.958.0 AEB_REF=v0.348 aeb_bootstrap
+AEBGET_SOURCE_ONLY=1 . <(curl -fsSL https://raw.githubusercontent.com/aether-lang-dev/aeb/v0.350/get.sh)
+AE_PIN=0.958.0 AEB_REF=v0.350 aeb_bootstrap
 ```
 
 Then build the engine (the one thing every binding needs) and, for a given
