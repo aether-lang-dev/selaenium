@@ -3,7 +3,7 @@ name = "selaenium"
 version = "0.14.2"
 
 # What a consumer gets from `ae add github.com/aether-lang-dev/selaenium`
-# (ae >= 0.637.0, which resolves [dependencies] onto the module search path —
+# (ae >= 0.637.0, which resolves dependencies onto the module search path —
 # no --lib, no path knowledge on the consumer's side). See the aether repo's
 # docs/module-system-design.md, "Dependencies resolve onto the search path".
 #
