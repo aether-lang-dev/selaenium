@@ -37,7 +37,14 @@ done
 if [ "$DO_TOOLCHAIN" = "1" ]; then
   "$HERE/toolchain.sh"
 fi
-export PATH="${PREFIX:-$HOME/.local}/bin:$HOME/.aether/bin:$PATH"
+# The toolchain this run installed goes first. With --no-toolchain the caller's
+# PATH wins (a lab host runs a pinned aeb from a private prefix), and the default
+# prefix is only a fallback behind it.
+if [ "$DO_TOOLCHAIN" = "1" ]; then
+  export PATH="${PREFIX:-$HOME/.local}/bin:$HOME/.aether/bin:$PATH"
+else
+  export PATH="$PATH:${PREFIX:-$HOME/.local}/bin:$HOME/.aether/bin"
+fi
 command -v aeb >/dev/null 2>&1 || { echo "ci/run: aeb not on PATH (run ci/toolchain.sh)"; exit 1; }
 
 # Pick the target set.
